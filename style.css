@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    text-align: center;
+}
+
+h1{
+    margin-bottom: 20px;
+    color: plum;
+}
+
+.quote-box{
+    background-color: white;
+    width: 500px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px black;
+}
+
+#quote{
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: purple;
+}
+
+#author{
+    margin-bottom: 20px;
+    color: burlywood;
+}
+
+#btn{
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#btn:hover{
+    opacity: 0.9;
+}
+
+.container{
+    background-color: darkgray;
+    padding: 10%; 
+}
+
